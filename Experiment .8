@@ -1,0 +1,26 @@
+
+#include <stdio.h> 
+int main()
+{   
+int a, b, c, max;
+int num = 65; 
+float x = 12.75; 
+char ch = 'A'; 
+printf("Enter three numbers: ");
+scanf("%d %d %d", &a, &b, &c); 
+// Finding maximum using ternary operator  
+max = (a > b) ? ((a > c) ? a : c) : ((b > c) ? b : c); 
+printf("Maximum number = %d\n", max); 
+// Type casting   
+float f = (float)a; 
+int i = (int)x; 
+int ascii = (int)ch; 
+char character = (char)num;
+
+printf("\nType Casting Results:\n"); 
+printf("Integer to Float: %.2f\n", f); 
+printf("Float to Integer: %d\n", i); 
+printf("Character to Integer (ASCII): %d\n", ascii); 
+printf("Integer to Character: %c\n", character); 
+return 0; 
+}
