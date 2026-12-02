@@ -1,0 +1,27 @@
+#include <stdio.h>
+#include <math.h> 
+int main() 
+{  
+float u, a, t, V, S; 
+float q, b, c, T; 
+float p, H;  
+// Equation 1: V = u + at  
+printf("Enter u, a and t: "); 
+scanf("%f %f %f", &u, &a, &t);
+V = u + a * t; 
+printf("V = %.2f\n", V); 
+// Equation 2: S = ut + 1/2 at^2 
+S = u * t + 0.5 * a * pow(t, 2); 
+printf("S = %.2f\n", S); 
+// Equation 3: T = 2q + sqrt(b) + 9c
+printf("Enter q, b and c: "); 
+scanf("%f %f %f", &q, &b, &c);
+T = 2 * q + sqrt(b) + 9 * c;
+printf("T = %.2f\n", T); 
+// Equation 4: H = sqrt(b^2 + p^2)
+printf("Enter b and p: ");  
+scanf("%f %f", &b, &p); 
+H = sqrt(pow(b, 2) + pow(p, 2));  
+printf("H = %.2f\n", H); 
+return 0; 
+}
