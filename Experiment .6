@@ -1,0 +1,20 @@
+#include <stdio.h> 
+int main()
+{  
+short int a = 10;   
+long int b = 100000;  
+signed int c = -50; 
+unsigned int d = 50;
+printf("Size of short int: %zu bytes\n", sizeof(a)); 
+printf("Size of long int: %zu bytes\n", sizeof(b));
+printf("Size of signed int: %zu bytes\n", sizeof(c));  
+printf("Size of unsigned int: %zu bytes\n", sizeof(d));
+    printf("\nSample Arithmetic Operations:\n"); 
+    printf("Addition: %d + %u = %u\n", a, d, a + d);  
+    printf("Subtraction: %u - %d = %u\n", d, a, d - a); 
+    printf("Multiplication: %d * %u = %u\n", a, d, a * d); 
+    printf("Division: %u / %d = %u\n", d, a, d / a);
+    printf("Remainder: %u %% %d = %u\n", d, a, d % a);
+    printf("Signed value: %d\n", c); 
+    printf("Unsigned value: %u\n", d); 
+    return 0; }
