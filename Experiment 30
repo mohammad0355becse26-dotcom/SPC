@@ -1,0 +1,24 @@
+#include <stdio.h>
+struct Employee
+{
+ int id;
+ char name[30]; // array within structure
+ float salary;
+};
+int main()
+{
+ struct Employee emp[5]; // array of structure
+ int i;
+ for (i = 0; i < 5; i++)
+ {
+ printf("Enter id, name and salary of employee %d: ", i + 1);
+ scanf("%d %29s %f", &emp[i].id, emp[i].name, &emp[i].salary);
+ }
+ printf("\nEmployee Details:\n");
+ printf("%-8s%-14s%s\n", "ID", "Name", "Salary");
+ for (i = 0; i < 5; i++)
+ {
+ printf("%-8d%-14s%.2f\n", emp[i].id, emp[i].name, emp[i].salary);
+ }
+ return 0;
+}
