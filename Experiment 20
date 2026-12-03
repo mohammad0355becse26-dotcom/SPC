@@ -1,0 +1,42 @@
+#include <stdio.h>
+int main()
+{
+ int i, first = 0, second = 1, next;
+ int n, sum = 0;
+ printf("First 10 Fibonacci numbers: ");
+ for (i = 1; i <= 10; i++)
+ {
+ printf("%d ", first);
+ next = first + second;
+ first = second;
+ second = next;
+ }
+ printf("\nEnter N: ");
+ scanf("%d", &n);
+ for (i = 2; i <= n; i += 2)
+ sum += i;
+ printf("Sum of even numbers till %d = %d\n", n, sum);
+ printf("Using break: ");
+ for (i = 1; i <= 10; i++)
+ {
+ if (i == 5) break;
+ printf("%d ", i);
+ }
+ printf("\nUsing continue: ");
+ for (i = 1; i <= 5; i++)
+ {
+ if (i == 3) continue;
+ printf("%d ", i);
+ }
+ printf("\nUsing goto: ");
+ i = 1;
+start:
+ if (i <= 3)
+ {
+2
+ printf("%d ", i);
+ i++;
+ goto start;
+ }
+ return 0;
+}
